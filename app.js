@@ -1,6 +1,4 @@
 
-const WHATSAPP_NUMBER = "919538204077";
-
 const products = [
   {id:1,n:"Radish Microgreens",c:"MICROGREENS",p:120,img:"https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=600&q=80"},
   {id:2,n:"Sunflower Microgreens",c:"MICROGREENS",p:140,img:"https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80"},
@@ -35,19 +33,15 @@ document.getElementById("products").onclick = e => {
   const p = products.find(x => x.id == b.dataset.id);
 
   if (!p.p) {
-    window.open(
-      "https://wa.me/" + WHATSAPP_NUMBER + "?text=" +
-      encodeURIComponent("Hello LeafFinTails, I would like to enquire about " + p.n),
-      "_blank"
-    );
+    alert("Please contact hello@leaffintails.com for this item.");
     return;
   }
 
   cart.push(p);
-
   document.getElementById("count").textContent = cart.length;
-  document.getElementById("items").innerHTML =
-    cart.map(x => `<p>${x.n} — ${rupee(x.p)}</p>`).join("");
+  document.getElementById("items").innerHTML = cart.map(x =>
+    `<p>${x.n} — ${rupee(x.p)}</p>`
+  ).join("");
 
   document.getElementById("total").textContent =
     rupee(cart.reduce((s, x) => s + x.p, 0));
@@ -61,27 +55,35 @@ document.getElementById("bag").onclick = () =>
 document.getElementById("close").onclick = () =>
   document.getElementById("drawer").classList.remove("open");
 
-document.getElementById("checkout").textContent = "ORDER ON WHATSAPP";
-
+// WHATSAPP CHECKOUT
 document.getElementById("checkout").onclick = () => {
   if (cart.length === 0) {
     alert("Your bag is empty. Please add a product first.");
     return;
   }
 
-  const name = prompt("Please enter your name:");
-  if (!name || !name.trim()) return;
+  const name = prompt("Please enter your full name:");
+  if (!name || !name.trim()) {
+    alert("Name is required.");
+    return;
+  }
 
-  const phone = prompt("Please enter your mobile number:");
-  if (!phone || !phone.trim()) return;
+  const phone = prompt("Please enter your contact number:");
+  if (!phone || !phone.trim()) {
+    alert("Contact number is required.");
+    return;
+  }
 
-  const address = prompt("Please enter your delivery address:");
-  if (!address || !address.trim()) return;
+  const address = prompt("Please enter your complete delivery address:");
+  if (!address || !address.trim()) {
+    alert("Delivery address is required.");
+    return;
+  }
 
-  const total = cart.reduce((s, x) => s + x.p, 0);
+  const total = cart.reduce((sum, item) => sum + item.p, 0);
 
-  const orderLines = cart.map((x, i) =>
-    `${i + 1}. ${x.n} - ${rupee(x.p)}`
+  const orderItems = cart.map((item, index) =>
+    `${index + 1}. ${item.n} - ${rupee(item.p)}`
   ).join("\n");
 
   const message =
@@ -89,21 +91,20 @@ document.getElementById("checkout").onclick = () => {
 
 CUSTOMER DETAILS
 Name: ${name.trim()}
-Mobile: ${phone.trim()}
-Address: ${address.trim()}
+Contact: ${phone.trim()}
+Delivery Address: ${address.trim()}
 
 ORDER DETAILS
-${orderLines}
+${orderItems}
 
 Total: ${rupee(total)}
 
-Please confirm product availability, delivery charges and payment details.`;
+Please confirm my order.`;
 
-  const url =
-    "https://wa.me/" + WHATSAPP_NUMBER +
-    "?text=" + encodeURIComponent(message);
+  const whatsappURL =
+    "https://wa.me/919538204077?text=" + encodeURIComponent(message);
 
-  window.open(url, "_blank");
+  window.location.href = whatsappURL;
 };
 
 document.getElementById("signup").onsubmit = e => {
@@ -113,5 +114,4 @@ document.getElementById("signup").onsubmit = e => {
   e.target.reset();
 };
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
