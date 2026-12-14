@@ -16,17 +16,27 @@
 header {
   display: flex;
   align-items: center;
+  min-height: 120px;
+  box-sizing: border-box;
 }
 
 header .logo {
   display: flex;
   align-items: center;
+  line-height: 0;
 }
 
 header .logo img {
-  width: 260px !important;
+  width: 230px !important;
   height: auto !important;
-  max-height: 85px;
+  max-height: 70px !important;
   object-fit: contain;
   display: block;
+}
+
+@media (max-width: 600px) {
+  header .logo img {
+    width: 180px !important;
+    max-height: 60px !important;
+  }
 }
