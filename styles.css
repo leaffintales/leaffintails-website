@@ -38,5 +38,29 @@ header .logo img {
   header .logo img {
     width: 180px !important;
     max-height: 60px !important;
+    header {
+  min-height: 105px !important;
+  height: 105px !important;
+  padding: 0 30px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+header > .logo {
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+}
+
+header > .logo img {
+  width: 220px !important;
+  max-width: 220px !important;
+  height: auto !important;
+  max-height: 74px !important;
+  object-fit: contain !important;
+  display: block !important;
+  position: static !important;
+}
   }
 }
