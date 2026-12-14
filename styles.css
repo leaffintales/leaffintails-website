@@ -39,3 +39,20 @@ header .logo img {
     max-height: 72px !important;
   }
 }
+/* Larger navigation links and bag button */
+nav {
+  gap: 38px;
+}
+
+nav a {
+  font-size: 16px !important;
+  font-weight: 500;
+  padding: 12px 4px;
+}
+
+#bag {
+  font-size: 17px !important;
+  padding: 14px 26px !important;
+  min-width: 110px;
+  border-radius: 30px;
+}
