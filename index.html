@@ -4,8 +4,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <meta name="description" content="LeafFinTales — fresh microgreens, planted aquariums, terrariums and urban garden consulting and maintenance in Bengaluru.">
+
 <title>LeafFinTales | Grow a little wonder</title>
+
 <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -52,11 +55,17 @@ to your everyday life.
 <small class="sub">Grow · Create · Maintain · Enjoy nature</small>
 </div>
 
+<div class="hero-slideshow">
 <img
 id="heroImage"
-src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1100&q=85"
-alt="Beautiful green plants and nature"
+src="microgreens.jpg"
+alt="Fresh microgreens growing in a tray"
 >
+
+<div class="slide-caption" id="slideCaption">
+Fresh Microgreens
+</div>
+</div>
 
 </section>
 
@@ -78,30 +87,22 @@ alt="Beautiful green plants and nature"
 <div class="tiles">
 
 <a href="#shop">
-<img
-src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=85"
-alt="Fresh green plants and growing trays">
+<img src="microgreens.jpg" alt="Fresh microgreens tray">
 <b>Microgreens</b>
 </a>
 
 <a href="#services">
-<img
-src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=85"
-alt="Miniature green garden">
+<img src="terrarium.jpg" alt="Beautiful glass terrarium">
 <b>Terrariums</b>
 </a>
 
 <a href="#shop">
-<img
-src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=700&q=85"
-alt="Aquarium and aquatic life">
+<img src="aquarium.jpg" alt="Natural planted aquarium">
 <b>Aquatics</b>
 </a>
 
 <a href="#services">
-<img
-src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=85"
-alt="Urban home garden">
+<img src="Urban%20Garden.png" alt="Urban terrace garden">
 <b>Urban Gardens</b>
 </a>
 
@@ -132,16 +133,16 @@ Explore our nature-inspired products and growing essentials.
 
 <p class="muted">
 From planning and setup to regular care, we help bring
-natural beauty into urban homes and offices.
+natural beauty into urban homes, balconies and offices.
 </p>
 
 <div class="service-grid">
 
 <div class="service-card">
-<img
-src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=85"
-alt="Terrace garden">
+<img src="Urban%20Garden.png" alt="Urban terrace garden">
+
 <h3>Terrace Garden Consulting</h3>
+
 <p>
 Planning, designing and setting up productive terrace
 and balcony gardens for urban homes.
@@ -149,10 +150,10 @@ and balcony gardens for urban homes.
 </div>
 
 <div class="service-card">
-<img
-src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=85"
-alt="Microgreens and plants">
+<img src="microgreens.jpg" alt="Microgreens growing in a tray">
+
 <h3>Microgreens Setup & Support</h3>
+
 <p>
 Home and office microgreens setup, growing guidance,
 seed selection and ongoing support.
@@ -160,10 +161,10 @@ seed selection and ongoing support.
 </div>
 
 <div class="service-card">
-<img
-src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=700&q=85"
-alt="Aquarium">
+<img src="aquarium.jpg" alt="Natural planted aquarium">
+
 <h3>Aquarium & Aquascaping Care</h3>
+
 <p>
 Planted aquarium setup, cleaning, aquascaping
 and regular maintenance.
@@ -171,10 +172,10 @@ and regular maintenance.
 </div>
 
 <div class="service-card">
-<img
-src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=700&q=85"
-alt="Terrarium garden">
+<img src="terrarium.jpg" alt="Glass terrarium garden">
+
 <h3>Terrarium Consulting & Maintenance</h3>
+
 <p>
 Custom terrarium design, plant and moss selection,
 cleaning, moisture checks and ongoing maintenance.
@@ -204,9 +205,7 @@ GET A CONSULTATION ↗
 <!-- OUR STORY -->
 <section id="story" class="story">
 
-<img
-src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=85"
-alt="Growing plants">
+<img src="Urban%20Garden.png" alt="Urban gardening and green plants">
 
 <div>
 
@@ -217,7 +216,7 @@ alt="Growing plants">
 <p>
 LeafFinTales brings together the things that make a
 home feel alive — growing, creating, caring and discovering.
-A thoughtful space for microgreens, planted aquariums,
+A thoughtful space for fresh microgreens, planted aquariums,
 terrariums and urban gardens.
 </p>
 
@@ -252,11 +251,15 @@ and urban gardening guidance.
 <p>Get new arrivals, growing tips and inspiration.</p>
 
 <form id="signup">
+
 <input
 type="email"
 placeholder="Your email address"
-required>
+required
+>
+
 <button class="btn">KEEP ME POSTED ↗</button>
+
 </form>
 
 <small id="msg">No spam. Just the good stuff.</small>
@@ -302,25 +305,27 @@ hello@leaffintales.com
 
 </aside>
 
+<!-- EXISTING SHOP FUNCTIONALITY -->
 <script src="app.js"></script>
 
 <!-- HERO IMAGE SLIDESHOW -->
 <script>
+
 const slides = [
 {
-image: "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1100&q=85",
+image: "microgreens.jpg",
 caption: "Fresh Microgreens"
 },
 {
-image: "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=1100&q=85",
+image: "aquarium.jpg",
 caption: "Living Aquascapes"
 },
 {
-image: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1100&q=85",
+image: "terrarium.jpg",
 caption: "Miniature Terrarium Gardens"
 },
 {
-image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1100&q=85",
+image: "Urban%20Garden.png",
 caption: "Urban Terrace Gardens"
 }
 ];
@@ -328,8 +333,10 @@ caption: "Urban Terrace Gardens"
 let currentSlide = 0;
 
 const heroImage = document.getElementById("heroImage");
+const slideCaption = document.getElementById("slideCaption");
 
 if (heroImage) {
+
 heroImage.style.transition = "opacity 0.5s ease";
 
 setInterval(() => {
@@ -339,13 +346,22 @@ currentSlide = (currentSlide + 1) % slides.length;
 heroImage.style.opacity = "0";
 
 setTimeout(() => {
+
 heroImage.src = slides[currentSlide].image;
 heroImage.alt = slides[currentSlide].caption;
+
+if (slideCaption) {
+slideCaption.textContent = slides[currentSlide].caption;
+}
+
 heroImage.style.opacity = "1";
+
 }, 500);
 
 }, 5000);
+
 }
+
 </script>
 
 </body>
